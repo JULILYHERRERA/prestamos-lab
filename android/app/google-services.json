@@ -1,0 +1,67 @@
+{
+  "project_info": {
+    "project_number": "510177671067",
+    "project_id": "gastos-personales-cc2b1",
+    "storage_bucket": "gastos-personales-cc2b1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:510177671067:android:f3d11802c83b77a0c1133e",
+        "android_client_info": {
+          "package_name": "com.example.flutter_application_1"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA0BhUVrc1brjK54X2SZ4RKwmHI9LxCGNE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:510177671067:android:fa9d293a1df00568c1133e",
+        "android_client_info": {
+          "package_name": "com.example.gastos_personales"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA0BhUVrc1brjK54X2SZ4RKwmHI9LxCGNE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:510177671067:android:ac1803508a8835eac1133e",
+        "android_client_info": {
+          "package_name": "com.example.gastos_personales_estudio"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA0BhUVrc1brjK54X2SZ4RKwmHI9LxCGNE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
